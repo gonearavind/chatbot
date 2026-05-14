@@ -1,0 +1,524 @@
+{
+  "users": [
+    {
+      "id": "8f70c35c-abb0-4271-a5d4-52d6b0c3793c",
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "passwordHash": "$2a$10$QnvzxLvlbmdN/kCOKw9so.vZwUWgV/t85ILO/CfMbQYecsiBJMnai",
+      "phone": "9999999999",
+      "created_at": "2026-04-25T12:13:07.078Z"
+    },
+    {
+      "id": "ab346545-43d0-421e-9d49-5a140f2b5f52",
+      "name": "aravind",
+      "email": "gonearavind5@gmail.com",
+      "passwordHash": "$2a$10$mwttuSPOlyvMo5nqOQZ5z.TbgJEzEKYflv6f0WhDDgZPkoJEe/d3O",
+      "phone": "9876543210",
+      "created_at": "2026-04-25T12:28:00.797Z"
+    },
+    {
+      "id": "e2e27220-54d0-47c2-b199-b5a39bb945d4",
+      "name": "chinna",
+      "email": "ara@gmail.com",
+      "passwordHash": "$2a$10$nhU1csM4W5trJU2DnAOzS.hE4WuLzqR.MddveD/HNfYVbvi6Jt/9K",
+      "created_at": "2026-04-25T16:19:28.630Z"
+    },
+    {
+      "id": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "name": "mani",
+      "email": "mani@gmail.com",
+      "passwordHash": "$2a$10$2fN9XxrnnGzWPwO0FnwVxujHTV0btj9GpMhau9eh2sYgauOKKbt/K",
+      "created_at": "2026-04-25T16:47:56.848Z"
+    },
+    {
+      "id": "64b4a862-8987-4eb7-a066-f63018eb75cd",
+      "name": "Verifier",
+      "email": "verify989a989b@example.com",
+      "passwordHash": "$2a$10$FJcvrKkOyrYJEAHCfPFmKeRqlFLKNcvCKYJzNxBC5MmJL6EDlw.yG",
+      "phone": "9999999999",
+      "created_at": "2026-04-25T17:25:19.866Z"
+    },
+    {
+      "id": "138303e0-cb87-42fc-b83a-c2b02fdbdec5",
+      "name": "Verifier",
+      "email": "verifydfb872ed@example.com",
+      "passwordHash": "$2a$10$VQM5Ti8I/cgiBp4hXc1J8.6iCdgI/93AdE2LNH2R8CwXJtcwV1rl.",
+      "phone": "9999999999",
+      "created_at": "2026-04-25T17:26:32.882Z"
+    },
+    {
+      "id": "3ae199f6-db46-4c95-a3a1-ecf8f4e03288",
+      "name": "Verifier",
+      "email": "verifyb5f26f20@example.com",
+      "passwordHash": "$2a$10$pWfsmForcalBIuEsqmGrpuDnT2KRi0iVkU3cr6FlAQcnJIhbbei76",
+      "phone": "9999999999",
+      "created_at": "2026-04-25T17:28:12.613Z"
+    },
+    {
+      "id": "41e162e3-6974-416e-b9d6-7d164c15b1c2",
+      "name": "Verifier",
+      "email": "verify1929a0ef@example.com",
+      "passwordHash": "$2a$10$IWxDBx6CZjDa8X49nlnYM.GYB5Gp2v9tafE.aYJWrp2WlVmnLQDrK",
+      "phone": "9999999999",
+      "created_at": "2026-04-25T17:29:58.425Z"
+    },
+    {
+      "id": "5fe313c1-9eb8-476c-afb7-07977390d6ba",
+      "name": "chinna",
+      "email": "chinna@gmail.com",
+      "passwordHash": "$2a$10$ZHBXOSXju/x1mb.1SuMJFOn51eBTrl9DCmBSnZ.8Ra35t6z8bJ/z2",
+      "created_at": "2026-04-26T04:08:51.429Z"
+    },
+    {
+      "id": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "name": "arun",
+      "email": "arun@gmail.com",
+      "passwordHash": "$2a$10$h8CWUxX.iFf/sMG06VVrme8uS2J4DgEQMqZw/x06i2vfHPU24uF9G",
+      "created_at": "2026-04-27T02:48:03.224Z"
+    },
+    {
+      "id": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "name": "Chat Check",
+      "email": "chatcheck_1777302771@example.com",
+      "passwordHash": "$2a$10$UwnjmQ059UGI/gxWJjlZH.tSlxuCFNJ3f16/QZL08LoHZHsIIhP/u",
+      "phone": "9999999999",
+      "created_at": "2026-04-27T15:12:52.480Z"
+    }
+  ],
+  "callRequests": [
+    {
+      "id": "9760be8e-aae0-43ff-8a3d-673298f8e5ea",
+      "userId": "8f70c35c-abb0-4271-a5d4-52d6b0c3793c",
+      "name": "Test User",
+      "email": "testuser@example.com",
+      "phoneNumber": "9999999999",
+      "preferredCourse": "B.Tech CSE - Admissions",
+      "created_at": "2026-04-25T12:13:07.729Z",
+      "status": "queued"
+    },
+    {
+      "id": "6f3e0462-db97-484b-9aea-007d0e2252e4",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "name": "mani",
+      "email": "mani@gmail.com",
+      "phoneNumber": "9182779438",
+      "preferredCourse": "CSE - Cyber Security - Admissions",
+      "created_at": "2026-04-26T17:22:19.351Z",
+      "status": "queued"
+    },
+    {
+      "id": "8e61cb6d-a1a3-4215-9a67-12fb1647845b",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "name": "arun",
+      "email": "arun@gmail.com",
+      "phoneNumber": "9182779438",
+      "preferredCourse": "CSE - Cyber Security - Admissions",
+      "created_at": "2026-05-01T16:48:59.783Z",
+      "status": "queued"
+    }
+  ],
+  "academicCalendar": {
+    "firstYear": {
+      "midExams": "04 Nov 2024 - 09 Nov 2024",
+      "semesterExams": "25 Jan 2025 - 03 Feb 2025"
+    },
+    "secondYear": {},
+    "thirdYear": {},
+    "fourthYear": {}
+  },
+  "chatLogs": [
+    {
+      "id": "cdb7b235-2caa-4654-b5a8-312ed21d7154",
+      "userId": "41e162e3-6974-416e-b9d6-7d164c15b1c2",
+      "question": "Tell me about placements",
+      "intent": "placements",
+      "created_at": "2026-04-25T17:29:58.436Z"
+    },
+    {
+      "id": "ca0f85b3-9f6b-4309-82c7-c6c811edb28b",
+      "userId": "5fe313c1-9eb8-476c-afb7-07977390d6ba",
+      "question": "Is hostel available?",
+      "intent": "hostel_query",
+      "created_at": "2026-04-26T04:10:12.659Z"
+    },
+    {
+      "id": "c65bd48a-ab49-4b57-ae8a-ac2e429fb926",
+      "userId": "5fe313c1-9eb8-476c-afb7-07977390d6ba",
+      "question": "when eaxms for 2nd years",
+      "intent": "general_query",
+      "created_at": "2026-04-26T04:10:41.342Z"
+    },
+    {
+      "id": "cbdeefd9-4bf4-409b-87d2-a6e0196872a5",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "question": "What courses are offered?",
+      "intent": "courses_query",
+      "created_at": "2026-04-26T17:19:09.322Z"
+    },
+    {
+      "id": "15b5fab7-e41b-4145-9583-b3a4e1e71bb6",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "question": "tell more",
+      "intent": "general_query",
+      "created_at": "2026-04-26T17:19:42.413Z"
+    },
+    {
+      "id": "42f5cfe2-ada9-489f-8f40-ba22ae12e446",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "question": "when exams for 3rd years",
+      "intent": "exam_query",
+      "created_at": "2026-04-26T17:20:02.742Z"
+    },
+    {
+      "id": "72f0ec4e-6cb6-46ef-b652-eacf42c21b7b",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "question": "for 2nd years",
+      "intent": "general_query",
+      "created_at": "2026-04-26T17:20:13.451Z"
+    },
+    {
+      "id": "16d167f4-6c29-417e-bee9-edde23a645a6",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "question": "when exams for 2nd years",
+      "intent": "exam_query",
+      "created_at": "2026-04-26T17:20:40.291Z"
+    },
+    {
+      "id": "62722d33-15b9-4fca-9355-ac34c59cfe54",
+      "userId": "eaff0e5b-bda4-4815-a798-65f591ffc097",
+      "question": "tell date when",
+      "intent": "general_query",
+      "created_at": "2026-04-26T17:21:00.537Z"
+    },
+    {
+      "id": "3b381f59-fdae-40ae-9a4b-68c3adb2a66d",
+      "userId": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "question": "tell me about cse department",
+      "intent": "department_query",
+      "department": "Computer Science and Engineering",
+      "created_at": "2026-04-27T15:12:52.572Z"
+    },
+    {
+      "id": "0b8dec76-399d-4364-ae4b-60546a5b8176",
+      "userId": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "question": "what about placements",
+      "intent": "placements_query",
+      "department": "Computer Science and Engineering",
+      "created_at": "2026-04-27T15:12:53.119Z"
+    },
+    {
+      "id": "223411be-df56-4184-8b98-734d2fd6b575",
+      "userId": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "question": "who is the hod?",
+      "intent": "faculty_query",
+      "department": "Computer Science and Engineering",
+      "created_at": "2026-04-27T15:12:53.637Z"
+    },
+    {
+      "id": "f1cc59c7-6d12-438d-8c7b-64598497c43d",
+      "userId": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "question": "2nd year exam dates",
+      "intent": "exam_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-04-27T15:12:54.149Z"
+    },
+    {
+      "id": "9f3122b4-e0f3-431c-b434-8c535f5cd208",
+      "userId": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "question": "what about timetable",
+      "intent": "timetable_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-04-27T15:12:54.673Z"
+    },
+    {
+      "id": "907274cc-a75b-4e02-b6c9-144d1cd5fabf",
+      "userId": "19582936-de7a-40b6-928c-e93b3d416c85",
+      "question": "student login portal",
+      "intent": "portal_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-04-27T15:12:55.192Z"
+    },
+    {
+      "id": "74af2832-3e53-4fd9-8a9f-da735df46240",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "What is the student login portal?",
+      "intent": "portal_query",
+      "created_at": "2026-04-27T15:47:28.444Z"
+    },
+    {
+      "id": "c4aa7f9b-d045-4aa5-a14a-d17114eeb624",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "2nd year exam dates",
+      "intent": "exam_query",
+      "year": "2nd Year",
+      "created_at": "2026-04-27T15:47:50.789Z"
+    },
+    {
+      "id": "fa2e33ca-d92b-410a-940d-060500a3a277",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Show academic calendar details",
+      "intent": "academic_calendar",
+      "year": "2nd Year",
+      "created_at": "2026-04-27T15:47:59.860Z"
+    },
+    {
+      "id": "9b6416c7-7a6f-4820-b868-011bd2522671",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Tell me about admissions",
+      "intent": "admissions_query",
+      "year": "2nd Year",
+      "created_at": "2026-04-27T15:48:08.367Z"
+    },
+    {
+      "id": "b3127e63-6042-426b-95e7-5baaeecd849f",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Show CSE department details",
+      "intent": "department_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-05-01T16:37:58.114Z"
+    },
+    {
+      "id": "8ea315b2-fb6d-4fed-bf59-aa29988b4d8a",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "2nd year exam dates",
+      "intent": "exam_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-05-01T16:38:16.473Z"
+    },
+    {
+      "id": "0503f21c-a0e1-4210-aa4a-bcc924392546",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "How do admissions work?",
+      "intent": "admissions_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-05-01T16:38:25.847Z"
+    },
+    {
+      "id": "0fb5a7a3-b218-4d95-980e-e06b79bf29fd",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "give academic calender for 2nd year",
+      "intent": "admissions_query",
+      "department": "Computer Science and Engineering",
+      "year": "2nd Year",
+      "created_at": "2026-05-01T16:39:09.266Z"
+    },
+    {
+      "id": "ddce51b4-4088-43b8-a3e8-4764fc328395",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "see cybersecurity",
+      "intent": "department_query",
+      "department": "CSE - Cyber Security",
+      "year": "2nd Year",
+      "created_at": "2026-05-01T16:40:22.230Z"
+    },
+    {
+      "id": "5998761b-7003-4ded-8a71-3a7959c9fe40",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Give academic calendar for 1st year",
+      "intent": "academic_calendar",
+      "department": "CSE - Cyber Security",
+      "year": "1st Year",
+      "created_at": "2026-05-01T16:59:58.184Z"
+    },
+    {
+      "id": "56231dfc-4eae-4833-8a3a-d03739ebf550",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "for 2n d years",
+      "intent": "academic_calendar",
+      "department": "CSE - Cyber Security",
+      "year": "1st Year",
+      "created_at": "2026-05-01T17:00:17.812Z"
+    },
+    {
+      "id": "f4f50f1c-3db9-458f-a163-3155718a462a",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "i want acadamic  for 2nd year",
+      "intent": "general",
+      "department": "CSE - Cyber Security",
+      "year": "2nd Year",
+      "created_at": "2026-05-01T17:00:48.737Z"
+    },
+    {
+      "id": "55722a03-5de8-4932-819b-e461fd554bd7",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Give academic calendar for 1st year",
+      "intent": "academic_calendar",
+      "department": "CSE - Cyber Security",
+      "year": "1st Year",
+      "created_at": "2026-05-04T07:00:11.538Z"
+    },
+    {
+      "id": "46303482-ce13-4656-81c1-b9754bcd8191",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Show CSE department details",
+      "intent": "departments",
+      "department": "Computer Science and Engineering",
+      "year": "1st Year",
+      "created_at": "2026-05-04T07:00:30.882Z"
+    },
+    {
+      "id": "62bc1b5f-e6d6-4f9f-9031-858f52918b65",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Give academic calendar for 1st year",
+      "intent": "academic_calendar",
+      "department": "Computer Science and Engineering",
+      "year": "1st Year",
+      "created_at": "2026-05-04T07:00:42.370Z"
+    },
+    {
+      "id": "14b2c67f-2691-4636-a2e6-c693809a2f3d",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "How do admissions work?",
+      "intent": "admissions",
+      "department": "Computer Science and Engineering",
+      "year": "1st Year",
+      "created_at": "2026-05-04T07:03:43.038Z"
+    },
+    {
+      "id": "85d1dd5b-ff46-465f-9d31-8708530923b6",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "Show CSE department details",
+      "intent": "departments",
+      "department": "Computer Science and Engineering",
+      "year": "1st Year",
+      "created_at": "2026-05-04T07:03:46.585Z"
+    },
+    {
+      "id": "67bbaab7-3e03-48d6-a9f2-9717d8c63fca",
+      "userId": "a8a03702-1d6c-4372-abad-f86daf0277ed",
+      "question": "is rhis coolege good for placements",
+      "intent": "general",
+      "department": "Computer Science and Engineering",
+      "year": "1st Year",
+      "created_at": "2026-05-04T07:04:19.021Z"
+    }
+  ],
+  "chatContexts": {
+    "eaff0e5b-bda4-4815-a798-65f591ffc097": {
+      "lastIntent": "exam_query",
+      "department": null,
+      "faculty": null,
+      "year": {
+        "key": "secondYear",
+        "label": "2nd Year"
+      },
+      "updatedAt": "2026-04-26T17:20:40.291Z"
+    },
+    "19582936-de7a-40b6-928c-e93b3d416c85": {
+      "lastIntent": "portal_query",
+      "department": "Computer Science and Engineering",
+      "faculty": "Mr. G. Prasad",
+      "year": {
+        "key": "secondYear",
+        "label": "2nd Year"
+      },
+      "updatedAt": "2026-04-27T15:12:55.191Z"
+    },
+    "a8a03702-1d6c-4372-abad-f86daf0277ed": {
+      "lastIntent": "general",
+      "department": "Computer Science and Engineering",
+      "faculty": null,
+      "year": {
+        "key": "firstYear",
+        "label": "1st Year"
+      },
+      "updatedAt": "2026-05-04T07:04:19.021Z"
+    }
+  },
+  "knowledgeBase": {
+    "chatSettings": {
+      "defaultSuggestions": [
+        "Show CSE department details",
+        "Who is the HOD of AIML?",
+        "2nd year exam dates",
+        "How do admissions work?",
+        "Tell me about placements"
+      ]
+    },
+    "scholarships": {
+      "note": "Scholarship or tuition reimbursement details were not clearly published on the official pages currently loaded in this project."
+    },
+    "timetables": {
+      "default": {
+        "note": "A public timetable was not found in the official data currently loaded for this project."
+      }
+    },
+    "quickActions": [
+      {
+        "label": "Apply Now",
+        "type": "link",
+        "value": "https://www.sphoorthyengg.ac.in/admission-procedure"
+      },
+      {
+        "label": "Student Login",
+        "type": "link",
+        "value": "https://sphoorthyautonomous.in/"
+      },
+      {
+        "label": "Academic Calendar",
+        "type": "link",
+        "value": "https://www.sphoorthyengg.ac.in/public/assets/uploads/calendars/10-calendar-1730196807.pdf"
+      },
+      {
+        "label": "Departments",
+        "type": "link",
+        "value": "https://www.sphoorthyengg.ac.in/courses-offered"
+      },
+      {
+        "label": "Download Brochure",
+        "type": "link",
+        "value": "https://www.sphoorthyengg.ac.in/contact-us//1000"
+      },
+      {
+        "label": "Call Admissions",
+        "type": "link",
+        "value": "tel:+919392119392"
+      },
+      {
+        "label": "WhatsApp",
+        "type": "link",
+        "value": "https://wa.me/919392119392?text=Hi%2C%20I%20have%20a%20question%20about%20Sphoorthy%20Engineering%20College."
+      }
+    ],
+    "facultyDirectory": {
+      "CSE - Artificial Intelligence and Machine Learning": [
+        "Mrs. S. Indhumathi - Head of Department",
+        "Mr. Mohammed Afzal - Assistant Professor",
+        "Mr. K. Praveen Kumar - Assistant Professor",
+        "Dr. M. Ramesh - Associate Professor"
+      ],
+      "CSE - Data Science": [
+        "Dr. K. Ramesh Rao - HoD of Data Science",
+        "Mrs. K. Sneha - Assistant Professor",
+        "Mr. Mohammed Miskeen Ali - Assistant Professor"
+      ],
+      "CSE - Cyber Security": [
+        "Mrs. P. Sandhya Rani - Head of Department"
+      ],
+      "Freshman Engineering": [
+        "Dr. P. Gayatri Pavani - HoD, Freshman Engineering"
+      ],
+      "Computer Science and Engineering": [
+        "Mr. G. Prasad - HoD of CSE"
+      ]
+    },
+    "departmentNotes": {
+      "CSE - Data Science": [
+        "The department page says Data Science started in 2020 with intake of 180 students.",
+        "The official page mentions project-based learning, internships, and domain-specific MOUs."
+      ],
+      "CSE - Cyber Security": [
+        "The official department page mentions ethical hacking, digital forensics, and cryptography."
+      ],
+      "Freshman Engineering": [
+        "The HOD message says the department was established in 2004 and now has intake of 600 students."
+      ]
+    }
+  }
+}
